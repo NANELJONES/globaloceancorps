@@ -3,6 +3,7 @@ import { Geist, Geist_Mono ,Poppins} from "next/font/google";
 import "./globals.css";
 import Footer from "./components/Footer";
 import ReactLenis from "lenis/react";
+import { Analytics } from "@vercel/analytics/next";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -41,6 +42,7 @@ export default function RootLayout({
         {children}
         </ReactLenis>
         <Footer />
+        <Analytics />
       </body>
     </html>
   );
