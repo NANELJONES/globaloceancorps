@@ -12,9 +12,9 @@ const AffiliatedActions = () => {
 
   return (
     <div className="w-full py-12">
-      <h2 className="!text-[3em] md:!text-[4em] text-white mb-4">Affiliated Actions</h2>
+      <h2 className="!text-[3em] md:!text-[4em] text-white mb-4">Other Affiliated Actions</h2>
       <p className="text-white/80 max-w-2xl mb-8">
-        Ocean Decade partners and affiliated actions working alongside COESSING.
+        Other Ocean Decade actions affiliated with Global Ocean Corps.
       </p>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

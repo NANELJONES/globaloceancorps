@@ -75,7 +75,7 @@ const Subsidiaries = () => {
           transition={fadeUp.transition}
         >
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-2">
-            Ocean Schools
+            Ocean Science Summer Schools
           </h2>
           <div className="w-full h-[1px] bg-white/40 mb-6" />
         </motion.div>

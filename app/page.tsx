@@ -26,10 +26,10 @@ export default function Home() {
             </section>
           </div>
         </div>
-        <AffiliatedActions />
         <section id="initiatives">
           <Subsidiaries />
         </section>
+        <AffiliatedActions />
         <section id="team">
           <Team />
         </section>
